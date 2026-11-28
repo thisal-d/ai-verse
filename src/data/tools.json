@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "4.1.0",
-    "lastUpdated": "2026-11-25"
+    "lastUpdated": "2026-11-28"
   },
   "tools": [
     {
@@ -7127,6 +7127,77 @@
       "logo": {
         "dark": "ai-tools/logo/png/crewai-dark.png",
         "light": "ai-tools/logo/png/crewai-light.png"
+      }
+    },
+    {
+      "id": 219,
+      "name": "Design Arena",
+      "description": "Crowdsourced benchmarking platform for comparing and ranking AI models on websites, UI, images, video, and 3D design through blind head-to-head voting.",
+      "url": "https://www.designarena.ai/",
+      "categories": [
+        "Design",
+        "Research & Analysis",
+        "Coding & Dev"
+      ],
+      "keywords": [
+        "Design Arena",
+        "designarena",
+        "designarena.ai",
+        "design arena ai",
+        "AI design benchmark",
+        "UI benchmark",
+        "web design arena",
+        "frontend benchmark",
+        "AI leaderboard",
+        "model comparison",
+        "blind test",
+        "ELO score",
+        "AI design evaluation",
+        "UI generation",
+        "crowdsourced benchmark",
+        "creative AI ranking"
+      ],
+      "pricing": [
+        "Free"
+      ],
+      "logo": {
+        "dark": "ai-tools/logo/jpg/design-arena.jpg",
+        "light": "ai-tools/logo/jpg/design-arena.jpg"
+      }
+    },
+    {
+      "id": 220,
+      "name": "Upscaler.video",
+      "description": "Free, private, browser-based AI video and image upscaler that enhances resolution locally on your device with no uploads or sign-up.",
+      "url": "https://free.upscaler.video/",
+      "categories": [
+        "Video & Animation",
+        "Image Generation"
+      ],
+      "keywords": [
+        "Upscaler.video",
+        "free.upscaler.video",
+        "video upscaler",
+        "AI video upscaler",
+        "free video upscaler",
+        "image upscaler",
+        "browser video upscaler",
+        "client-side upscaler",
+        "local AI upscaler",
+        "private video upscaler",
+        "WebGL upscaler",
+        "video enhancement",
+        "upscale video online",
+        "resolution enhancer",
+        "no sign-up upscaler",
+        "upscaler"
+      ],
+      "pricing": [
+        "Free"
+      ],
+      "logo": {
+        "dark": "ai-tools/logo/svg/upscaler-video.svg",
+        "light": "ai-tools/logo/svg/upscaler-video.svg"
       }
     }
   ]
