@@ -7199,6 +7199,40 @@
         "dark": "ai-tools/logo/svg/upscaler-video.svg",
         "light": "ai-tools/logo/svg/upscaler-video.svg"
       }
+    },
+    {
+      "id": 221,
+      "name": "Health Vietnam",
+      "description": "Free informational clinical calculators, nutrition tools, reusable SKILL.md agent packages, and a zero-auth remote MCP server across 15 languages.",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "categories": [
+        "Research & Analysis",
+        "AI Agents",
+        "Translation & Language"
+      ],
+      "keywords": [
+        "Health Vietnam",
+        "clinical calculators",
+        "nutrition planner",
+        "MCP server",
+        "agent skills",
+        "SKILL.md",
+        "WHO Asia-Pacific BMI",
+        "multilingual health",
+        "Vietnamese healthcare",
+        "public health",
+        "evidence-based research",
+        "free health tools",
+        "zero-auth MCP"
+      ],
+      "pricing": [
+        "Free",
+        "Open Source"
+      ],
+      "logo": {
+        "dark": "ai-tools/logo/svg/health-vietnam.svg",
+        "light": "ai-tools/logo/svg/health-vietnam.svg"
+      }
     }
   ]
 }
