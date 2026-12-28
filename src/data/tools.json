@@ -7199,6 +7199,35 @@
         "dark": "ai-tools/logo/svg/upscaler-video.svg",
         "light": "ai-tools/logo/svg/upscaler-video.svg"
       }
+    },
+    {
+      "id": 221,
+      "name": "LobbyClip",
+      "description": "Create short AI duo videos from two photos of friends, couples or pets, using one-time paid credits without a subscription.",
+      "url": "https://www.lobbyclip.com/",
+      "categories": [
+        "Video & Animation"
+      ],
+      "keywords": [
+        "LobbyClip",
+        "AI duo video",
+        "two photo video",
+        "photo to video",
+        "friends video",
+        "couple video",
+        "pet video",
+        "MP4",
+        "portrait video",
+        "landscape video",
+        "one-time credits"
+      ],
+      "pricing": [
+        "Paid"
+      ],
+      "logo": {
+        "dark": "ai-tools/logo/png/lobbyclip.png",
+        "light": "ai-tools/logo/png/lobbyclip.png"
+      }
     }
   ]
 }
