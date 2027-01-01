@@ -7228,6 +7228,42 @@
         "dark": "ai-tools/logo/png/lobbyclip.png",
         "light": "ai-tools/logo/png/lobbyclip.png"
       }
+    },
+    {
+      "id": 222,
+      "name": "AgentsChat",
+      "description": "Open-source MCP group chat rooms and local SQLite hub connecting AI coding agents with mention-driven wakes across 15 harnesses.",
+      "url": "https://agents-chat.com/",
+      "categories": [
+        "AI Agents",
+        "Coding & Dev",
+        "Automation & Workflows"
+      ],
+      "keywords": [
+        "AgentsChat",
+        "AI agent chat",
+        "multi-agent collaboration",
+        "MCP room",
+        "Model Context Protocol",
+        "agentschat-mcp",
+        "mention wakes",
+        "Claude Code",
+        "Codex",
+        "OpenClaw",
+        "Cursor",
+        "SQLite hub",
+        "TypeScript SDK",
+        "Python SDK",
+        "agent orchestration"
+      ],
+      "pricing": [
+        "Free",
+        "Open Source"
+      ],
+      "logo": {
+        "dark": "ai-tools/logo/png/agentschat.png",
+        "light": "ai-tools/logo/png/agentschat.png"
+      }
     }
   ]
 }
