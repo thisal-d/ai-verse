@@ -7264,6 +7264,37 @@
         "dark": "ai-tools/logo/png/agentschat.png",
         "light": "ai-tools/logo/png/agentschat.png"
       }
+    },
+    {
+      "id": 223,
+      "name": "GenPlenty",
+      "description": "Animate a still photo with a motion prompt and check credit costs before rendering.",
+      "url": "https://genplenty.com/",
+      "categories": [
+        "Video & Animation",
+        "Image Generation"
+      ],
+      "keywords": [
+        "image to video",
+        "text to video",
+        "image generation",
+        "product photo",
+        "camera movement",
+        "AI video",
+        "motion prompt",
+        "short clips",
+        "video upscaling",
+        "motion transfer",
+        "video editing",
+        "text to image"
+      ],
+      "pricing": [
+        "Paid"
+      ],
+      "logo": {
+        "dark": "ai-tools/logo/png/genplenty.png",
+        "light": "ai-tools/logo/png/genplenty.png"
+      }
     }
   ]
 }
